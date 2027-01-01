@@ -1,0 +1,8 @@
+{
+  "phone": "010-0000-0000",
+  "greeting": "안녕하세요. 우리동네 설치점입니다.",
+  "required_tags": ["#우리동네", "#설치후기"],
+  "max_tags": 30,
+  "min_photos": 5,
+  "avoid_words": ["최저가", "업계 1위"]
+}

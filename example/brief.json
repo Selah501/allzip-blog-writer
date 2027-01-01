@@ -1,0 +1,15 @@
+{
+  "note": "지어낸 예제입니다. 실제 손님이나 현장이 아닙니다.",
+  "consent": true,
+  "place": "가나아파트",
+  "products": [{ "name": "사각 싱크볼", "model": "SAMPLE-850" }],
+  "overall": "둥근 싱크볼을 사각으로 바꿈. 하부장 배관이 벽 쪽으로 붙어 있어 배수관 길이를 다시 맞춤.",
+  "photos": [
+    { "file": "01.jpg", "stage": "작업 전", "caption": "둥근 싱크볼" },
+    { "file": "02.jpg", "stage": "점검", "caption": "하부장 배관" },
+    { "file": "03.jpg", "stage": "철거", "caption": "싱크볼을 뺀 상판" },
+    { "file": "04.jpg", "stage": "설치", "caption": "새 사각 싱크볼을 올리는 중" },
+    { "file": "05.jpg", "stage": "완성", "caption": "설치가 끝난 사각 싱크볼" },
+    { "file": "06.jpg", "stage": "확인", "caption": "물을 받아 누수 확인" }
+  ]
+}
